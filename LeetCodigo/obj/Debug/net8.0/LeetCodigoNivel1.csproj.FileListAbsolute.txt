@@ -1,0 +1,14 @@
+C:\Users\pedro\source\repos\desafiosleetcode\LeetCodigo\bin\Debug\net8.0\LeetCodigoNivel1.exe
+C:\Users\pedro\source\repos\desafiosleetcode\LeetCodigo\bin\Debug\net8.0\LeetCodigoNivel1.deps.json
+C:\Users\pedro\source\repos\desafiosleetcode\LeetCodigo\bin\Debug\net8.0\LeetCodigoNivel1.runtimeconfig.json
+C:\Users\pedro\source\repos\desafiosleetcode\LeetCodigo\bin\Debug\net8.0\LeetCodigoNivel1.dll
+C:\Users\pedro\source\repos\desafiosleetcode\LeetCodigo\bin\Debug\net8.0\LeetCodigoNivel1.pdb
+C:\Users\pedro\source\repos\desafiosleetcode\LeetCodigo\obj\Debug\net8.0\LeetCodigoNivel1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pedro\source\repos\desafiosleetcode\LeetCodigo\obj\Debug\net8.0\LeetCodigoNivel1.AssemblyInfoInputs.cache
+C:\Users\pedro\source\repos\desafiosleetcode\LeetCodigo\obj\Debug\net8.0\LeetCodigoNivel1.AssemblyInfo.cs
+C:\Users\pedro\source\repos\desafiosleetcode\LeetCodigo\obj\Debug\net8.0\LeetCodigoNivel1.csproj.CoreCompileInputs.cache
+C:\Users\pedro\source\repos\desafiosleetcode\LeetCodigo\obj\Debug\net8.0\LeetCodigoNivel1.dll
+C:\Users\pedro\source\repos\desafiosleetcode\LeetCodigo\obj\Debug\net8.0\refint\LeetCodigoNivel1.dll
+C:\Users\pedro\source\repos\desafiosleetcode\LeetCodigo\obj\Debug\net8.0\LeetCodigoNivel1.pdb
+C:\Users\pedro\source\repos\desafiosleetcode\LeetCodigo\obj\Debug\net8.0\LeetCodigoNivel1.genruntimeconfig.cache
+C:\Users\pedro\source\repos\desafiosleetcode\LeetCodigo\obj\Debug\net8.0\ref\LeetCodigoNivel1.dll
