@@ -2,6 +2,7 @@
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
+using System.Text.RegularExpressions;
 using System.Threading.Tasks;
 
 namespace LeetCodigoNivel1
@@ -16,8 +17,6 @@ namespace LeetCodigoNivel1
 
                 string[] reverso = new string[palindromo.Length];
 
-
-                //Verificar se a primeira letra é igual a ultima letra, e se a segunda letra é igual a antepenultima e etc...
                 foreach (string palavra in palindromo)
                 {
                     if (EhPalindromo(palavra))
@@ -43,13 +42,12 @@ namespace LeetCodigoNivel1
                     }
                 }
             }
-
-            static bool EhPalindromo(string palavra)
+        //funciona apenas para palavras sem espaços e sem caracteres especiais
+        static bool EhPalindromo(string palavra)
             {
                 string palavraNormalizada = palavra.ToUpper();
                 int inicio = 0;
-            // esse - 1 é para ajustar o índice, pois o índice começa em 0, logo as palavras começam a ser idexadas a partir do 0.
-            int fim = palavraNormalizada.Length - 1;
+                int fim = palavraNormalizada.Length - 1;
 
                 while (inicio < fim)
                 {
@@ -63,6 +61,18 @@ namespace LeetCodigoNivel1
                 return true;
 
             }
+        static bool EhPalindromo2(string s)
+        {
+            if (string.IsNullOrEmpty(s))
+                return true;
+
+            s = s.ToLower();
+
+            s = Regex.Replace(s, "[^a-z0-9]", "");
+
+            string reverso = new string(s.Reverse().ToArray());
+            return s == reverso;
+        }
 
         }
     }
